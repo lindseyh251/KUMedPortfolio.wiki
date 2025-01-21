@@ -23,6 +23,19 @@ This repository showcases the advanced projects and analyses I have completed du
 - STAT 840: Linear Regression
 - STAT 823: Introduction to Programming and Applied Statistics in R 
 
+## Table of Contents ## 
+- [Linear Regression Project](#linear-regression-project)
+- [How to Create New Repository?](#how-to-create-new-repository)
+- [How to Create Subfolders in your Repository?](#how-to-create-subfolders-in-your-repository)
+- [How to Upload Projects in your Repository?](#how-to-upload-projects-in-your-repository)
+- [How to Fork a Repository?](#how-to-fork-a-repository)
+
+
+
+
+## Linear Regression Project ## 
+
+
 
 ## Contact ##
 Please connect with me on LinkedIn: https://www.linkedin.com/in/lindsey-hornberger/ 
