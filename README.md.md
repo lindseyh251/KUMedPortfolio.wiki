@@ -22,3 +22,8 @@ This repository showcases the advanced projects and analyses I have completed du
 - DATA 824: Data Visualization and Acquisition
 - STAT 840: Linear Regression
 - STAT 823: Introduction to Programming and Applied Statistics in R 
+
+
+## Contact ##
+Please connect with me on LinkedIn: https://www.linkedin.com/in/lindsey-hornberger/ 
+or email me at ljvbcllh@gmail.com
