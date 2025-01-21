@@ -25,17 +25,16 @@ This repository showcases the advanced projects and analyses I have completed du
 
 ## Table of Contents ## 
 - [Linear Regression Project](#linear-regression-project)
-- [How to Create New Repository?](#how-to-create-new-repository)
-- [How to Create Subfolders in your Repository?](#how-to-create-subfolders-in-your-repository)
-- [How to Upload Projects in your Repository?](#how-to-upload-projects-in-your-repository)
-- [How to Fork a Repository?](#how-to-fork-a-repository)
+- [Categorical Data Analysis Project](#categorical-data-analysis-project)
+- [SAS Project](#sas-project)
+
 
 
 
 
 ## Linear Regression Project ## 
-
-
+## Categorical Data Analysis Project## 
+## SAS Project## 
 
 ## Contact ##
 Please connect with me on LinkedIn: https://www.linkedin.com/in/lindsey-hornberger/ 
