@@ -1,6 +1,6 @@
 # 📚 KU Medical Center Portfolio
 
-Hi, I'm Lindsey! I am an applied statistics and data science student currently pursuing my Master's in Data Science at the University of Kansas Medical Center. I also work as a Data Modernization intern for the Kansas Department of Health and Environment (KDHE) and as a Student Administrative Assistant at the Institute of Policy and Social Research (IPSR) at KU. 
+Hi, I'm Lindsey! I am an applied statistics and data science student currently pursuing my Master's degree at the University of Kansas Medical Center. I also work as a Data Modernization intern for the Kansas Department of Health and Environment (KDHE) and as a Student Administrative Assistant at the Institute of Policy and Social Research (IPSR) at KU. 
 
 This repository showcases the advanced projects and analyses I have completed during my Master's Program and demonstrates my knowledge of statistical modeling, programming, and data science. 
 
