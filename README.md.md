@@ -4,7 +4,7 @@ Hi, I'm Lindsey! I am an applied statistics and data science student currently p
 
 This repository showcases the advanced projects and analyses I have completed during my Master's Program and demonstrates my knowledge of statistical modeling, programming, and data science. 
 
-**My Programming Languages**
+## My Programming Languages ##
 - R
 - Python
 - Tableau
