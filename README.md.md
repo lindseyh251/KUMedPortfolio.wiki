@@ -33,8 +33,8 @@ This repository showcases the advanced projects and analyses I have completed du
 
 
 ## Linear Regression Project ## 
-## Categorical Data Analysis Project## 
-## SAS Project## 
+## Categorical Data Analysis Project ## 
+## SAS Project ## 
 
 ## Contact ##
 Please connect with me on LinkedIn: https://www.linkedin.com/in/lindsey-hornberger/ 
