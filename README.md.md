@@ -53,5 +53,5 @@ This project was completed in R for my Categorical Data Analysis course (STAT 83
 ## SAS Project ## 
 
 ## Contact ##
-Please connect with me on [Linkedin](https://www.linkedin.com/in/lindsey-hornberger/)
+Please connect with me on [LinkedIn](https://www.linkedin.com/in/lindsey-hornberger/)
 or email me at ljvbcllh@gmail.com. 
