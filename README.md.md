@@ -36,7 +36,7 @@ This repository showcases the advanced projects and analyses I have completed du
 [Predicting Life Expectancy of Different Countries from Gross Domestic Product.pdf](https://github.com/user-attachments/files/18524887/Predicting.Life.Expectancy.of.Different.Countries.from.Gross.Domestic.Product.pdf)
 
 [Predicting Prostate Specific Antigen Levels from Prognostic Clinical Measurements in Men with Advanced Prostate Cancer](https://github.com/user-attachments/assets/4aaf3e50-7f1c-4b74-a215-51f7569179c9)
-[R Markdown file](https://github.com/user-attachments/files/18524985/Final.Rmd.zip)
+[(R Markdown file)](https://github.com/user-attachments/files/18524985/Final.Rmd.zip)
 
 
 ## Categorical Data Analysis Project ## 
