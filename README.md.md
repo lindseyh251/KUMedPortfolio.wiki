@@ -33,7 +33,10 @@ This repository showcases the advanced projects and analyses I have completed du
 
 
 ## Linear Regression Project ## 
+[Predicting Life Expectancy of Different Countries from Gross Domestic Product.pdf](https://github.com/user-attachments/files/18524887/Predicting.Life.Expectancy.of.Different.Countries.from.Gross.Domestic.Product.pdf)
+
 ## Categorical Data Analysis Project ## 
+
 ## SAS Project ## 
 
 ## Contact ##
