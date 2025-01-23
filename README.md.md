@@ -40,6 +40,8 @@ This project was completed in R for my Linear Regression course (STAT 840) and i
 
 [Predicting Prostate Specific Antigen Levels from Prognostic Clinical Measurements in Men with Advanced Prostate Cancer.pdf](https://github.com/user-attachments/assets/4aaf3e50-7f1c-4b74-a215-51f7569179c9)
 [(R Markdown zip)](https://github.com/user-attachments/files/18524985/Final.Rmd.zip)
+[PowerPointSlidesforPSA.pptx](https://github.com/user-attachments/files/18526051/PSAFinal.pptx)
+
 
 This project was completed in R for my Introduction to Programming and Applied Statistics course (STAT 823) and performs statistical linear modeling to determine if there is an association between prostate-specific antigen (PSA level) and prognostic clinical measurements in men with advanced prostate cancer. 
 
