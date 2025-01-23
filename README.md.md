@@ -33,7 +33,7 @@ This repository showcases the advanced projects and analyses I have completed du
 
 
 ## Linear Regression Modeling Projects ## 
-Predicting Life Expectancy of Different Countries from Gross Domestic Product.pdf](https://github.com/user-attachments/files/18525467/Predicting.Life.Expectancy.of.Different.Countries.from.Gross.Domestic.Product.pdf)
+[Predicting Life Expectancy of Different Countries from Gross Domestic Product.pdf](https://github.com/user-attachments/files/18525467/Predicting.Life.Expectancy.of.Different.Countries.from.Gross.Domestic.Product.pdf)
 
 This project was completed in R for my Linear Regression course (STAT 840) and investigates the relationship between GDP and life expectancy across different countries between 2000 and 2015 while controlling for other potential sources of variation. 
 
