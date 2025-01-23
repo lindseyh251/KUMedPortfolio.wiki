@@ -33,12 +33,14 @@ This repository showcases the advanced projects and analyses I have completed du
 
 
 ## Linear Regression Modeling Projects ## 
-[Predicting Life Expectancy of Different Countries from Gross Domestic Product.pdf](https://github.com/user-attachments/files/18524887/Predicting.Life.Expectancy.of.Different.Countries.from.Gross.Domestic.Product.pdf)
+Predicting Life Expectancy of Different Countries from Gross Domestic Product.pdf](https://github.com/user-attachments/files/18525467/Predicting.Life.Expectancy.of.Different.Countries.from.Gross.Domestic.Product.pdf)
+
+This project was completed in R for my Linear Regression course (STAT 840) and investigates the relationship between GDP and life expectancy across different countries between 2000 and 2015 while controlling for other potential sources of variation. 
 
 [Predicting Prostate Specific Antigen Levels from Prognostic Clinical Measurements in Men with Advanced Prostate Cancer.pdf](https://github.com/user-attachments/assets/4aaf3e50-7f1c-4b74-a215-51f7569179c9)
 [(R Markdown file)](https://github.com/user-attachments/files/18524985/Final.Rmd.zip)
 
-This project was completed in R for my linear regression course (STAT 840) and performs statistical linear modeling to determine if there is an association between prostate-specific antigen (PSA level) and prognostic clinical measurements in men with advanced prostate cancer. 
+This project was completed in R for my Introduction to Programming and Applied Statistics course (STAT 823) and performs statistical linear modeling to determine if there is an association between prostate-specific antigen (PSA level) and prognostic clinical measurements in men with advanced prostate cancer. 
 
 
 
