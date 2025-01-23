@@ -43,10 +43,11 @@ This project was completed in R for my Linear Regression course (STAT 840) and i
 This project was completed in R for my Introduction to Programming and Applied Statistics course (STAT 823) and performs statistical linear modeling to determine if there is an association between prostate-specific antigen (PSA level) and prognostic clinical measurements in men with advanced prostate cancer. 
 
 
-
-
-
 ## Categorical Data Analysis Project ## 
+[Predicting a Death Event from Ejection Fraction Values in Patients with Cardiovascular Diseases.pdf](https://github.com/user-attachments/files/18525565/FINALpdf.pdf)
+[R Markdown](https://github.com/user-attachments/files/18525574/MyFinal.Rmd.zip)
+
+This project was completed in R for my Categorical Data Analysis course (STAT 835) and investigates the relationship between a “death event” (0,1) and ejection fraction for patients at the Faisalabad Institute of Cardiology and at the Allied Hospital in Faisalabad (Punjab, Pakistan) during April–December 2015 while controlling for other potential sources of variation.
 
 ## SAS Project ## 
 
