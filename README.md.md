@@ -52,6 +52,10 @@ This project was completed in R for my Categorical Data Analysis course (STAT 83
 
 ## SAS Project ## 
 
+## Resume ## 
+
+[Resume.pdf](https://github.com/user-attachments/files/18525693/LLHnmtResume2024.pdf)
+
 ## Contact ##
 Please connect with me on [LinkedIn](https://www.linkedin.com/in/lindsey-hornberger/)
 or email me at ljvbcllh@gmail.com. 
