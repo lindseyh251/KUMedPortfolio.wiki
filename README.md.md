@@ -24,7 +24,7 @@ This repository showcases the advanced projects and analyses I have completed du
 - STAT 823: Introduction to Programming and Applied Statistics in R 
 
 ## Table of Contents ## 
-- [Linear Regression Project](#linear-regression-project)
+- [Linear Regression Projects](#linear-regression-project)
 - [Categorical Data Analysis Project](#categorical-data-analysis-project)
 - [SAS Project](#sas-project)
 
