@@ -9,6 +9,7 @@ This repository showcases the advanced projects and analyses I have completed du
 - Python
 - Tableau
 - SAS
+- JMP
 
 
 ## Courses ##
